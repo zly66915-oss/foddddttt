@@ -1,0 +1,246 @@
+
+import { MenuItem } from './types';
+
+export const MENU_ITEMS: MenuItem[] = [
+  // --- المقبلات (Appetizers) ---
+  {
+    id: 1101,
+    name: 'حمص بطحينة بغدادي',
+    description: 'حمص كريمي مع زيت الزيتون البكر والكمون.',
+    price: 4000,
+    category: 'مقبلات',
+    image: 'https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 1102,
+    name: 'متبل باذنجان مشوي',
+    description: 'باذنجان مشوي على الفحم مع الطحينة والزبادي.',
+    price: 4500,
+    category: 'مقبلات',
+    image: 'https://images.unsplash.com/photo-1596797038530-2c39fa81b487?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 1103,
+    name: 'صحن مقبلات مشكل ملكي',
+    description: 'تشكيلة من حمص، متبل، بابا غنوج، تبولة، وجاجيك.',
+    price: 10000,
+    category: 'مقبلات',
+    image: 'https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 1104,
+    name: 'كبة حلب (5 قطع)',
+    description: 'كبة أرز محشوة باللحم المفروم واللوز والزبيب.',
+    price: 7500,
+    category: 'مقبلات',
+    image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 1105,
+    name: 'بورك جبن (6 قطع)',
+    description: 'عجينة رقيقة مقرمشة محشوة بمزيج من الأجبان والنعناع.',
+    price: 6000,
+    category: 'مقبلات',
+    image: 'https://images.unsplash.com/photo-1623341214825-9f4f963727da?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- القوزي والمشويات (Iraqi Classics) ---
+  {
+    id: 1,
+    name: 'قوزي عراقي ملكي',
+    description: 'لحم غنم طازج مطهو ببطء يقدم مع تمن العنبر والمكسرات.',
+    price: 18000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 2,
+    name: 'كباب أربيل',
+    description: 'شيش كباب لحم غنم مشوي على الفحم بالطريقة الكردية.',
+    price: 12000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 9,
+    name: 'دولمة عراقية (جدر صغير)',
+    description: 'خضروات محشوة بالخلطة العراقية الحامضة مع الضلوع.',
+    price: 15000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 11,
+    name: 'مرق بامية باللحم',
+    description: 'بامية طازجة مع قطع لحم الغنم تقدم مع تمن أبيض.',
+    price: 14000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1546241072-48010ad28c2c?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 12,
+    name: 'باجة عراقية كاملة',
+    description: 'طبق الباجة التقليدي (رأس، كراعين، ممبار) مطهو بعناية.',
+    price: 24000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1616070829624-88405a488491?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 13,
+    name: 'مشاوي مشكلة XL',
+    description: 'كباب، تكة لحم، تكة دجاج، وريش غنم (يكفي شخصين).',
+    price: 28000,
+    category: 'قوزي ومشويات',
+    image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- البيتزا (Pizza) ---
+  {
+    id: 101,
+    name: 'بيتزا إيطالية مشكلة',
+    description: 'صوص طماطم، موزاريلا، فلفل، زيتون، وقطع دجاج.',
+    price: 10000,
+    category: 'بيتزا',
+    image: 'https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 104,
+    name: 'بيتزا دجاج رانش',
+    description: 'قطع دجاج مشوية مع صوص الرانش الأبيض والذرة.',
+    price: 12500,
+    category: 'بيتزا',
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 106,
+    name: 'بيتزا سوبر سوبريم',
+    description: 'غنية باللحم البقري، الببروني، والخضروات المشكلة.',
+    price: 13000,
+    category: 'بيتزا',
+    image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- البرجر (Burgers) ---
+  {
+    id: 301,
+    name: 'برجر عراقي (صمون حجري)',
+    description: 'لحم بقري مشوي بخبز الصمون العراقي مع عمبة وبصل.',
+    price: 6000,
+    category: 'برجر',
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 302,
+    name: 'بيج تشيز برجر',
+    description: 'قطعتين لحم 150غم مع صوص الجبنة السائل.',
+    price: 9000,
+    category: 'برجر',
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 305,
+    name: 'برجر زنجر حار',
+    description: 'صدر دجاج مقرمش مع هالبينو وصوص نار.',
+    price: 7500,
+    category: 'برجر',
+    image: 'https://images.unsplash.com/photo-1619096279114-4260a4fd83ed?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- كنتاكي ودجاج (Fast Food) ---
+  {
+    id: 201,
+    name: 'دلو السعادة (8 قطع)',
+    description: '8 قطع دجاج مقرمش مع بطاطس وكول سلو ومشروب.',
+    price: 22000,
+    category: 'كنتاكي ودجاج',
+    image: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 205,
+    name: 'وجبة ريزو دجاج',
+    description: 'أرز مبهر مع قطع الدجاج المقرمشة وصوص الريزو الشهير.',
+    price: 7500,
+    category: 'كنتاكي ودجاج',
+    image: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 206,
+    name: 'ساندوتش فاهيتا دجاج',
+    description: 'قطع دجاج مع فلفل ملون وبصل وجبنة بخبز فرنسي.',
+    price: 6500,
+    category: 'كنتاكي ودجاج',
+    image: 'https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- الباستا (Pasta) ---
+  {
+    id: 401,
+    name: 'فيتوتشيني بالكريمة',
+    description: 'مكرونة إيطالية مع صوص الكريمة والدجاج والفطر.',
+    price: 9500,
+    category: 'باستا',
+    image: 'https://images.unsplash.com/photo-1645112481338-3560e998e1f5?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 404,
+    name: 'مكرونة بالبشاميل عائلية',
+    description: 'طبقات المكرونة مع اللحم المفروم وصوص البشاميل الذهبي.',
+    price: 12000,
+    category: 'باستا',
+    image: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- الحلويات (Desserts) ---
+  {
+    id: 4,
+    name: 'كنافة نابلسية بالجبنة',
+    description: 'كنافة ساخنة تقدم مع القطر والفستق الحلبي.',
+    price: 4500,
+    category: 'حلويات',
+    image: 'https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=600&q=80',
+  },
+  {
+    id: 704,
+    name: 'صحن كليجة عراقية مشكل',
+    description: 'كليجة بالتمر والجوز والسمسم (شغل بيت).',
+    price: 10000,
+    category: 'حلويات',
+    image: 'https://images.unsplash.com/photo-1630138374163-f26038848419?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 705,
+    name: 'لقيمات بالعسل والسمسم',
+    description: 'كرات عجين مقلية مقرمشة مغطاة بالعسل الطبيعي.',
+    price: 5000,
+    category: 'حلويات',
+    image: 'https://images.unsplash.com/photo-1628080076241-119102ca9028?auto=format&fit=crop&w=600&q=80',
+  },
+
+  // --- المشروبات (Drinks) ---
+  {
+    id: 805,
+    name: 'شربت زبيب طبيعي',
+    description: 'عصير زبيب أسود طبيعي منعش (تخصصنا).',
+    price: 2500,
+    category: 'مشروبات',
+    image: 'https://images.unsplash.com/photo-1632731871589-9896cc8b3df9?auto=format&fit=crop&w=600&q=80',
+    isPopular: true,
+  },
+  {
+    id: 802,
+    name: 'شاي عراقي مهيل',
+    description: 'شاي سيلاني أصلي مخدر على الفحم.',
+    price: 1000,
+    category: 'مشروبات',
+    image: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=600&q=80',
+  }
+];
